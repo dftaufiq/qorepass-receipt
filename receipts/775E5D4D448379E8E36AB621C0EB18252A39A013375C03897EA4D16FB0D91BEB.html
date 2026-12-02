@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>QorePass Receipt — 775E5D4D448379E8…</title>
+<style>
+  body{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#0b0e14;color:#e6e9ef;margin:0;padding:2rem}
+  main{max-width:760px;margin:0 auto;background:#12161f;border:1px solid #2a3040;border-radius:12px;padding:1.5rem 2rem}
+  h1{font-size:1.25rem;margin:0 0 .25rem} .sub{color:#8b93a5;margin-bottom:1rem}
+  table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:.4rem .6rem;border-bottom:1px solid #232836;vertical-align:top;word-break:break-all}
+  th{color:#8b93a5;font-weight:600;white-space:nowrap}
+  .verdict{margin-top:1rem;padding:.9rem 1rem;border-radius:8px;font-weight:700}
+  .ok{background:#0f2e1d;color:#4ade80;border:1px solid #14532d} .bad{background:#2e1414;color:#f87171;border:1px solid #7f1d1d}
+  a{color:#7dd3fc}
+</style></head><body><main>
+<h1>QorePass Receipt</h1>
+<div class="sub">Q-Day readiness proof · qorechain-diana (testnet)</div>
+<table>
+<tr><th>Transaction</th><td>775E5D4D448379E8E36AB621C0EB18252A39A013375C03897EA4D16FB0D91BEB</td></tr>
+<tr><th>Block / time</th><td>10766708 · 2026-11-26T03:54:56Z</td></tr>
+<tr><th>Result code</th><td>0 (0 = success)</td></tr>
+<tr><th>Messages</th><td>/qorechain.pqc.v1.MsgOpenEVMWindow</td></tr>
+<tr><th>Signer</th><td>qor13hv8ee38lpvlzx8l0gmfw3pp8kjfveg03j6k2v</td></tr>
+<tr><th>Classical signature</th><td>secp256k1 · 64 bytes · 356743863e7377aa1a3dea6ccf86bb5cccdf530812b1080b…</td></tr>
+<tr><th>Post-quantum signature</th><td>ML-DSA-87 (FIPS 204) · 4627 bytes · b8e0a5f92dba3acf60d0fe6e7d2069defb68502cd1d75080…</td></tr>
+<tr><th>Chain verdict</th><td>pqc_hybrid_verify: verified (ML-DSA-87 (FIPS 204))</td></tr>
+<tr><th>Signer PQ key</th><td>registered on chain</td></tr>
+</table>
+<div class="verdict ok">VERIFIED — two signatures (secp256k1 + ML-DSA-87), confirmed by the chain's validators.</div>
+<p>Re-check it yourself: <a href="https://explore.qore.network/tx/775E5D4D448379E8E36AB621C0EB18252A39A013375C03897EA4D16FB0D91BEB">explorer</a> (switch to Testnet) or
+<code>GET https://api-testnet.qore.host/cosmos/tx/v1beta1/txs/775E5D4D448379E8E36AB621C0EB18252A39A013375C03897EA4D16FB0D91BEB</code> and look for the
+<code>PQCHybridSignature</code> extension and the <code>pqc_hybrid_verify</code> event.</p>
+</main></body></html>
