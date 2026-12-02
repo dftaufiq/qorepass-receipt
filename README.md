@@ -1,5 +1,8 @@
 # QorePass Receipt
 
+**Demo video (YouTube):** https://www.youtube.com/watch?v=-GJeLyZLSgA
+
+
 **Build Before Q-Day — Quantum Pass level** · QoreChain testnet (`qorechain-diana`)
 
 ![QorePass Receipt](featured-image.png)
