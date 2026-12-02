@@ -1,0 +1,49 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_28-3c1531aabe6ac0a5d77041c1e928da9cb4dcad8c",
+  "solcVersion": "0.8.28",
+  "solcLongVersion": "0.8.28+commit.7893614a",
+  "compilerType": "solc",
+  "toolVersions": {
+    "hardhat": "3.22.0"
+  },
+  "userSourceNameMap": {
+    "contracts/QDayAttestation.sol": "project/contracts/QDayAttestation.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "cancun",
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode.linkReferences",
+            "evm.bytecode.object",
+            "evm.bytecode.opcodes",
+            "evm.bytecode.sourceMap",
+            "evm.deployedBytecode.immutableReferences",
+            "evm.deployedBytecode.linkReferences",
+            "evm.deployedBytecode.object",
+            "evm.deployedBytecode.opcodes",
+            "evm.deployedBytecode.sourceMap",
+            "evm.methodIdentifiers"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/QDayAttestation.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.28;\n\n/// @title QDayAttestation\n/// @notice Stores a small \"I built before Q-Day\" attestation on the QoreChain\n///         testnet. The point of the exercise is not the storage — it is that\n///         the transaction which writes it is authorised through QoreChain's\n///         hybrid flow: the account's ML-DSA-87 key is registered on chain and\n///         the EVM window that admits this transaction was opened with a\n///         hybrid (secp256k1 + ML-DSA-87) signed message.\ncontract QDayAttestation {\n    struct Attestation {\n        address author;\n        string message;\n        uint256 timestamp;\n    }\n\n    Attestation[] public attestations;\n\n    event Attested(address indexed author, uint256 indexed index, string message);\n\n    function attest(string calldata message) external returns (uint256 index) {\n        index = attestations.length;\n        attestations.push(Attestation({author: msg.sender, message: message, timestamp: block.timestamp}));\n        emit Attested(msg.sender, index, message);\n    }\n\n    function count() external view returns (uint256) {\n        return attestations.length;\n    }\n}\n"
+      }
+    }
+  }
+}
