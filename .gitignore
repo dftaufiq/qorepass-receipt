@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+.wallet*
+keys/
+artifacts/
+cache/
+coverage/
+dist/
+*.log
