@@ -1,0 +1,36 @@
+{
+  "network": "testnet",
+  "chainId": "qorechain-diana",
+  "hash": "775E5D4D448379E8E36AB621C0EB18252A39A013375C03897EA4D16FB0D91BEB",
+  "height": "10766708",
+  "timestamp": "2026-11-26T03:54:56Z",
+  "code": 0,
+  "gasUsed": "186782",
+  "messages": [
+    "/qorechain.pqc.v1.MsgOpenEVMWindow"
+  ],
+  "memo": "",
+  "signer": "qor13hv8ee38lpvlzx8l0gmfw3pp8kjfveg03j6k2v",
+  "classical": {
+    "keyType": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey",
+    "signatureBytes": 64,
+    "signatureHexPrefix": "356743863e7377aa1a3dea6ccf86bb5cccdf530812b1080b"
+  },
+  "postQuantum": {
+    "present": true,
+    "extensionType": "/qorechain.pqc.v1.PQCHybridSignature",
+    "algorithm": "ML-DSA-87 (FIPS 204)",
+    "signatureBytes": 4627,
+    "signatureHexPrefix": "b8e0a5f92dba3acf60d0fe6e7d2069defb68502cd1d75080"
+  },
+  "chainVerdict": [
+    {
+      "address": "qor13hv8ee38lpvlzx8l0gmfw3pp8kjfveg03j6k2v",
+      "algorithm_id": "dilithium5",
+      "status": "verified"
+    }
+  ],
+  "signerPqcKeyRegistered": true,
+  "verified": true,
+  "explorerTxUrl": "https://explore.qore.network/tx/775E5D4D448379E8E36AB621C0EB18252A39A013375C03897EA4D16FB0D91BEB"
+}
